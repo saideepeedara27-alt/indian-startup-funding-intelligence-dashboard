@@ -1,57 +1,50 @@
-# Indian Startup Funding Intelligence Dashboard
+# Indian Startup Funding Dashboard (2020-2025)
 
-A polished Tableau Public dashboard that turns Indian startup funding data from 2020 to 2025 into an investor-style market intelligence view.
+This project explores startup funding activity in India between 2020 and 2025 using Tableau.
 
-The dashboard is designed to answer simple but important questions: where capital is flowing, which sectors and cities are leading, how funding rounds are distributed, and which startups and investors are shaping the market.
+The main idea behind the dashboard is to make the funding data easier to understand at a glance. Instead of only looking at raw rows, the dashboard brings together the important views: total funding, number of deals, funding trend over time, top sectors, leading cities, active investors, and the startups that received the highest funding.
 
-## Live Dashboard
+## Tableau Public Dashboard
 
-[View the dashboard on Tableau Public](https://public.tableau.com/app/profile/saideep.eedara5622/viz/Indian_Startup_Funding_2020_2025_Dashboard/ExecutiveFundingBoard)
+[View the live dashboard](https://public.tableau.com/app/profile/saideep.eedara5622/viz/Indian_Startup_Funding_2020_2025_Dashboard/ExecutiveFundingBoard)
 
-## Dashboard Pages
+## What I Analyzed
 
-### Executive Funding Board
-
-A high-level summary view built for quick reading and presentation:
-
-- Total capital funded
-- Total deal count
-- Average and median deal size
-- Mega-round capital
+- Overall funding raised by Indian startups
+- Number of deals from 2020 to 2025
 - Quarterly funding trend
-- Leading industries, cities, and round types
+- Top industries by total funding
+- Top startup cities by funding
+- Funding split by round type
+- Top investors and funded startups
+- Difference between average and median deal size
 
-### Market Deep Dive
+## Main Observations
 
-A more detailed view for exploring the market structure:
+- A small number of large funding rounds have a strong effect on the total funding amount.
+- FoodTech, Consumer Electronics, Retail, and Mobility appear among the strongest funded sectors in this dataset.
+- Pune, Kolkata, Delhi, and Gurugram stand out as major city clusters by funding.
+- The average deal size is much higher than the median deal size, which shows that the dataset has some very large outlier rounds.
 
-- Top investors by attributed funding
-- Top startups by total funding
-- Sector-level funding concentration
-- City-level funding concentration
+## Files in This Repository
 
-## Key Insights
-
-- The market shows strong capital concentration, with mega-rounds contributing a major share of total funding.
-- FoodTech leads the dataset by funded capital.
-- Pune appears as the strongest city cluster by total funding.
-- Deal sizes are highly skewed, so the dashboard uses both average and median deal values to avoid over-reading outliers.
-
-## Repository Contents
-
-| File | Purpose |
+| File | Description |
 | --- | --- |
-| `Indian_Startup_Funding_2020_2025_Dashboard.twbx` | Final packaged Tableau workbook with embedded extract data |
-| `build_startup_tableau.py` | Build script that prepares summaries, creates Tableau Hyper extracts, and packages the workbook |
-| `README.md` | Project documentation |
+| `indian_startup_funding_2020_2025_sample.csv` | Dataset used for the analysis |
+| `Indian_Startup_Funding_2020_2025_Dashboard.twbx` | Packaged Tableau workbook |
+| `README.md` | Project overview |
 
-## Technical Notes
+## Tools Used
 
-- Built for Tableau Public.
-- Uses packaged `.hyper` extracts so the workbook can be published publicly.
-- The final workbook is self-contained as a `.twbx` file.
-- Generated build folders and local dependency downloads are intentionally excluded from Git.
+- Tableau Public
+- CSV dataset
+- Basic data cleaning and aggregation
 
-## Project Goal
+## About the Dashboard
 
-This project was created as a clean, presentation-ready analytics portfolio piece: not just a chart collection, but a readable funding story with executive summary metrics, market leaders, and a deeper exploration layer.
+The dashboard has two views:
+
+- **Executive Funding Board** - summary of the most important funding metrics and trends.
+- **Market Deep Dive** - deeper look at industries, cities, investors, and startups.
+
+This project was made as a data visualization and analytics portfolio project.
